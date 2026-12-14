@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-14 ET — CTO-106: CLAUDE.md now routes deploys to Grok CTO by default
+
 ## 2026-12-14 ET — CTO-106: added CLAUDE.md Claude offload/handoff rules
 
 ## 2026-12-04 12:31 ET — CTO Assistant 1

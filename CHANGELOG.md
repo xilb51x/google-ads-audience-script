@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-14 ET — CTO-106: added CLAUDE.md Claude offload/handoff rules
+
 ## 2026-12-04 12:31 ET — CTO Assistant 1
 
 - **What changed:** Adopt the change-backup-and-kt standard: add CHANGELOG.md, docs/KNOWLEDGE_TRANSFER.md and README link (docs only)

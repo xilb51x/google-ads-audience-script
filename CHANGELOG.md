@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 16:30 ET — Docs: README refreshed to current state (README v1.0)
+
+- **Why:** James asked Dec 16 for every README/CHANGELOG to be current so another AI can take over the project cold.
+- **Files changed:** README.md (rewritten: what it is, file list, how to use, status "Legacy (2019), not maintained"), CHANGELOG.md (this entry)
+- **Tests:** docs only, none run
+- **Open items:** none recorded; legacy AdWordsApp API may be obsolete (unverified)
+
 ## 2026-12-14 ET — CTO-106: CLAUDE.md deploy-when-possible rule + GROK PROMPT handoff
 
 ## 2026-12-14 ET — CTO-106: CLAUDE.md now routes deploys to Grok CTO by default
